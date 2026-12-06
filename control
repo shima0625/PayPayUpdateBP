@@ -1,0 +1,11 @@
+Package: jp.shima.paypayupdatebp
+Name: PayPayUpdateBP
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: iOS 15のPayPay向けバージョン偽装tweak
+Maintainer: shima0625
+Author: shima0625
+Section: Tweaks
+Depends: firmware (>= 15.0), ellekit
+Conflicts: jp.shima.paypayversioncompat
+Replaces: jp.shima.paypayversioncompat
